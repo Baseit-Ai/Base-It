@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Base-It | Your Digital World</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#080d19;color:#f4f6ff;font-family:Arial,sans-serif}
+header{padding:20px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #202b42}
+.logo{font-size:27px;font-weight:bold;letter-spacing:1px}
+.logo span{color:#38bdff}
+nav a{color:#b9c4d8;text-decoration:none;margin-left:18px;font-size:14px}
+.hero{text-align:center;padding:75px 18px 55px}
+.tag{color:#55c8ff;font-size:13px;letter-spacing:3px}
+h1{font-size:clamp(38px,8vw,65px);margin:20px 0}
+h1 span{background:linear-gradient(90deg,#36c8ff,#a34cff);background-clip:text;color:transparent}
+.hero p{color:#aab5ca;line-height:1.7;max-width:550px;margin:auto}
+.search{max-width:550px;margin:30px auto 0;display:flex;background:#172238;border:1px solid #354563;border-radius:12px;padding:7px}
+.search input{flex:1;min-width:0;background:none;border:0;outline:0;color:white;padding:12px}
+.search button,.primary{background:linear-gradient(100deg,#168eff,#873dff);border:0;color:white;padding:13px 20px;border-radius:9px;font-weight:bold}
+section{padding:35px 6%}
+.section-title{text-align:center;font-size:27px;margin-bottom:25px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:17px}
+.card{background:#111c30;border:1px solid #263754;border-radius:15px;padding:25px}
+.card .symbol{font-size:30px;margin-bottom:15px}
+.card h3{margin-bottom:10px}
+.card p{color:#9eacc4;font-size:14px;line-height:1.6}
+.chat{max-width:650px;margin:auto;background:#111c30;border:1px solid #293c5b;padding:25px;border-radius:16px}
+.chat p{color:#aab5ca;line-height:1.6;margin:12px 0 20px}
+.chat input{width:100%;padding:15px;border-radius:9px;border:1px solid #354563;background:#091323;color:white;margin-bottom:12px}
+.note{font-size:12px;color:#8291aa;margin-top:12px}
+footer{text-align:center;padding:30px;color:#8492a9;border-top:1px solid #202b42;font-size:13px}
+@media(max-width:500px){nav a{margin-left:9px;font-size:12px}.hero{padding-top:55px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">BASE-<span>IT</span></div>
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#ai">AI</a>
+</nav>
+</header>
+
+<main>
+<div class="hero" id="home">
+<div class="tag">WELCOME TO THE FUTURE</div>
+<h1>Your World.<br><span>Your Intelligence.</span></h1>
+<p>Discover a smarter digital experience with Base-It. One platform for artificial intelligence, learning and digital discovery.</p>
+<div class="search">
+<input type="text" placeholder="Explore Base-It...">
+<button onclick="document.getElementById('ai').scrollIntoView({behavior:'smooth'})">Explore</button>
+</div>
+</div>
+
+<section id="services">
+<h2 class="section-title">Explore Our Platform</h2>
+<div class="cards">
+<div class="card">
+<div class="symbol">✦</div>
+<h3>Base-It AI</h3>
+<p>Your intelligent assistant for questions, writing, learning and creativity.</p>
+</div>
+<div class="card">
+<div class="symbol">◈</div>
+<h3>Base-It Discover</h3>
+<p>Discover and explore authorized digital content and public-domain resources.</p>
+</div>
+<div class="card">
+<div class="symbol">◎</div>
+<h3>Base-It Community</h3>
+<p>A place for users to connect, share ideas and learn together.</p>
+</div>
+</div>
+</section>
+
+<section id="ai">
+<h2 class="section-title">Meet Base-It AI</h2>
+<div class="chat">
+<h3>✦ Ask Base-It</h3>
+<p>Your personal AI assistant is coming soon. Ask questions, learn new things and explore possibilities.</p>
+<input type="text" placeholder="Your message will be enabled soon..." disabled>
+<button class="primary" disabled>Coming Soon</button>
+<div class="note">AI connection will be added in our next development phase.</div>
+</div>
+</section>
+</main>
+
+<footer>
+<strong>BASE-IT</strong><br><br>
+Your Digital Discovery Platform<br>
+© 2026 Base-It. All rights reserved.
+</footer>
+</body>
+</html>
