@@ -102,5 +102,54 @@ document.getElementById('chat').style.display='none';
 document.getElementById('welcome').style.display='block';
 }
 </script>
+  
+<script>
+async function sendMessage() {
+  const box = document.getElementById("message");
+  const value = box.value.trim();
+
+  if (!value) return;
+
+  document.getElementById("welcome").style.display = "none";
+
+  const chat = document.getElementById("chat");
+  chat.style.display = "block";
+
+  const userMsg = document.createElement("div");
+  userMsg.className = "message";
+  userMsg.textContent = value;
+  chat.appendChild(userMsg);
+
+  const reply = document.createElement("div");
+  reply.className = "message";
+  reply.textContent = "Base-It AI is thinking...";
+  chat.appendChild(reply);
+
+  box.value = "";
+
+  try {
+    const response = await fetch(
+      "https://baseit-ai-backend.trahujoo.workers.dev",
+      {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({ message: value })
+      }
+    );
+
+    const data = await response.json();
+
+    reply.textContent = data.reply || data.error || "No response received.";
+
+  } catch (error) {
+    reply.textContent = "Connection failed. Please try again.";
+  }
+
+  chat.scrollTop = chat.scrollHeight;
+}
+</script>
+
 </body>
 </html>
